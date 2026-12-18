@@ -26,6 +26,20 @@ In Claude Code:
 
 Then sign in with your Link in Seconds account when Claude asks.
 
+## Try it
+
+- "Make a link for this PDF so I can send it to a client."
+- "Give me one link for these 4 photos."
+- "How many views did my last link get, and from which countries?"
+- "Make a QR code for my menu link."
+
+## Data
+
+- **What is sent:** the files you ask Claude to share (or text Claude writes), the title or link name you choose, and your analytics questions. They go to linkinseconds.com over HTTPS.
+- **What is stored:** published files stay in your Link in Seconds account until you delete them. Every link is public to anyone who has the URL and is not listed anywhere. Files are type-checked and scanned before they are published. Nothing is deleted when a plan ends; links pause if the account is over its limit.
+- **What is not collected:** the plugin does not read your conversation beyond the inputs of a tool call.
+- **Sign-in and control:** you sign in with your Link in Seconds account. You can disconnect Claude at any time under Connected apps in your dashboard.
+
 ## What it can and cannot do
 
 It creates links and albums, lists your links and reads their analytics. It cannot

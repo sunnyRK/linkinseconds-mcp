@@ -19,5 +19,6 @@
     "analytics"
   ],
   "privacyPolicyUrl": "https://linkinseconds.com/privacy",
-  "repository": "https://github.com/sunnyRK/linkinseconds-mcp"
+  "repository": "https://github.com/sunnyRK/linkinseconds-mcp",
+  "displayName": "Link in Seconds"
 }
