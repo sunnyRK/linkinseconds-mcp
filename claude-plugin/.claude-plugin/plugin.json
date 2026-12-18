@@ -1,0 +1,23 @@
+{
+  "name": "link-in-seconds",
+  "version": "1.1.0",
+  "description": "Turn files into shareable links and albums from Claude, then see who opened them.",
+  "author": {
+    "name": "Link in Seconds",
+    "email": "support@linkinseconds.com",
+    "url": "https://linkinseconds.com"
+  },
+  "homepage": "https://linkinseconds.com",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "file sharing",
+    "pdf",
+    "link",
+    "album",
+    "photo gallery",
+    "qr code",
+    "analytics"
+  ],
+  "privacyPolicyUrl": "https://linkinseconds.com/privacy",
+  "repository": "https://github.com/sunnyRK/linkinseconds-mcp"
+}

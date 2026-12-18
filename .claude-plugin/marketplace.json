@@ -1,0 +1,15 @@
+{
+  "name": "link-in-seconds",
+  "owner": {
+    "name": "Link in Seconds",
+    "email": "support@linkinseconds.com"
+  },
+  "plugins": [
+    {
+      "name": "link-in-seconds",
+      "source": "./claude-plugin",
+      "description": "Turn files into shareable links and albums from Claude, then see who opened them."
+    }
+  ],
+  "description": "Link in Seconds: turn files into shareable links and albums from Claude, then see who opened them."
+}

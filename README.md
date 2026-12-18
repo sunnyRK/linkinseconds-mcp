@@ -19,6 +19,19 @@ closed source, and there is nothing to install or run: you connect to a URL.
 | Cost | Free plan (5 MB in total, no card). Paid plans from $1.50 a month |
 | Full docs | https://linkinseconds.com/docs/mcp |
 
+## Claude plugin (connector plus 8 skills)
+
+This repository is also a Claude plugin marketplace. The plugin connects Claude to the server above and adds 8 skills
+(share a file, share an album, QR code, who opened my link, PDF for a meeting, quick HTML page, audio, weekly report).
+In Claude Code:
+
+```
+/plugin marketplace add sunnyRK/linkinseconds-mcp
+/plugin install link-in-seconds --marketplace sunnyRK/linkinseconds-mcp
+```
+
+Details: [claude-plugin/README.md](claude-plugin/README.md)
+
 ## What can my AI assistant do with it?
 
 | Tool | What it does | Changes data? |
