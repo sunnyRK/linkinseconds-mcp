@@ -39,6 +39,8 @@ can ask for confirmation only where it matters.
 
 ### ChatGPT
 
+The plugin is listed in ChatGPT: [open Link in Seconds in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad9dae176408191a33bff9348374082) and click **Try in chat**. Or add it by hand:
+
 1. Open **Plugins** on chatgpt.com, click **Add**, then **Add custom MCP server**.
 2. Name: `Link in Seconds`. Server URL: `https://linkinseconds.com/api/mcp`. Authentication: OAuth.
 3. Click **Connect**, sign in to Link in Seconds and click **Allow**. No API key is needed.
