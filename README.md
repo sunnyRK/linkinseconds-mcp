@@ -1,4 +1,6 @@
 # Link in Seconds MCP server: share files as links from ChatGPT, Claude, Cursor and VS Code
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sunnyrk-linkinseconds-mcp-b18a3404/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sunnyrk-linkinseconds-mcp-b18a3404)
+
 
 The Link in Seconds MCP server lets an AI assistant turn a file into a public link that opens in any
 browser, then tell you how many people opened it. Viewers need no account and no app.
